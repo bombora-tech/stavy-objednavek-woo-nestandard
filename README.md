@@ -1,4 +1,4 @@
-# Bombora – Nestandardní stavy objednávek (WooCommerce)
+# Bombora Order Statuses – nestandardní stavy objednávek (WooCommerce)
 
 Plugin nahrazuje snippety z Code Snippets na zgruzie.cz. **Slugy stavů a ID e-mailů jsou stejné jako ve snippetech.** Staré objednávky si proto stav ponechají a nastavení e-mailů ve WooCommerce i šablony v Email Template Customizeru zůstanou zachované.
 
@@ -26,9 +26,20 @@ Plugin dále zajišťuje:
 - Výchozí šablony jsou v `templates/emails/`. Pokud v child šabloně existuje `woocommerce/emails/{id}.php` (bricks-child má `packed_order.php`, `on_the_road.php` a `ready_to_pick.php`), použije se soubor z šablony. Jakmile e-mail má šablonu v Email Template Customizeru, použije se ta.
 - Texty jsou přeložitelné (text domain `stavy-objednavek`) přes WPML → Překlad řetězců.
 
+## Instalace
+
+**Bombora → Moduly → Bombora Order Statuses → Instalovat → Aktivovat** (vyžaduje Bombora Manager ≥ 1.5.1). Složka pluginu: `bombora-order-statuses`.
+
+## Vydání nové verze
+1. Zvýšit verzi v hlavičce `bombora-order-statuses.php` i v konstantě `BOMBORA_SO_VERSION`.
+2. Doplnit `CHANGELOG.md` (sekce `## [X.Y.Z]`).
+3. Push do `main` → GitHub Action vytvoří Release `vX.Y.Z` s `bombora-order-statuses.zip` + `.sha256`. Weby aktualizaci uvidí v Bombora → Moduly.
+
+Repo musí zůstat **veřejné** (nebo musí být na webu `BOMBORA_GITHUB_TOKEN`), jinak ho Manager nestáhne.
+
 ## Migrace ze snippetů (zgruzie.cz)
 
-1. Nahraj a aktivuj plugin. Se snippety může běžet souběžně: plugin nezaregistruje e-mail, který už registruje snippet, takže nic nepřijde dvakrát.
+1. Nainstaluj a aktivuj modul přes Bombora Manager. Se snippety může běžet souběžně: plugin nezaregistruje e-mail, který už registruje snippet, takže nic nepřijde dvakrát.
 2. V Code Snippets deaktivuj:
    - Order status - Zabaleno
    - Order status - Na ceste

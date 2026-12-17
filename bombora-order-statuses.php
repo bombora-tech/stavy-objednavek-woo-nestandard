@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       Bombora – Nestandardní stavy objednávek
+ * Plugin Name:       Bombora Order Statuses
  * Plugin URI:        https://github.com/bombora-tech/stavy-objednavek-woo-nestandard
- * Description:       Vlastní stavy objednávek WooCommerce (Zabaleno, Na cestě, K vyzvednutí, Vráceno na sklad) včetně automatických e-mailů a podpory Email Template Customizer (VillaTheme). Nahrazuje dřívější snippety – slugy stavů i ID e-mailů zůstávají stejné.
+ * Description:       Nestandardní stavy objednávek WooCommerce (Zabaleno, Na cestě, K vyzvednutí, Vráceno na sklad) včetně automatických e-mailů a podpory Email Template Customizer (VillaTheme). Nahrazuje dřívější snippety – slugy stavů i ID e-mailů zůstávají stejné.
  * Version:           1.0.0
  * Author:            Bombora group s.r.o.
  * Text Domain:       stavy-objednavek
