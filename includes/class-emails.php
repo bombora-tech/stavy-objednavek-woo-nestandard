@@ -38,6 +38,7 @@ class Bombora_SO_Emails {
 	public static function register_emails( $emails ) {
 		require_once BOMBORA_SO_PATH . 'includes/emails/class-email-base.php';
 
+		// Základní e-maily (pevné třídy).
 		foreach ( self::map() as $key => $def ) {
 			if ( isset( $emails[ $key ] ) ) {
 				continue; // už registruje starý snippet / šablona
@@ -46,7 +47,51 @@ class Bombora_SO_Emails {
 			$emails[ $key ] = new $def[0]();
 		}
 
+		// E-maily vlastních stavů přidaných v administraci.
+		require_once BOMBORA_SO_PATH . 'includes/emails/class-email-custom.php';
+		foreach ( bombora_so_get_statuses() as $slug => $s ) {
+			if ( ! empty( $s['core'] ) || empty( $s['email'] ) || isset( $emails[ $s['email_key'] ] ) ) {
+				continue;
+			}
+			$emails[ $s['email_key'] ] = new Bombora_SO_Email_Custom( $slug, $s['email'], $s['label'] );
+		}
+
 		return $emails;
+	}
+
+	/**
+	 * Instance e-mailu pro daný stav (nebo null).
+	 *
+	 * @param string $slug Slug stavu bez "wc-".
+	 * @return WC_Email|null
+	 */
+	public static function email_for_status( $slug ) {
+		$statuses = bombora_so_get_statuses();
+		if ( empty( $statuses[ $slug ]['email'] ) || ! function_exists( 'WC' ) ) {
+			return null;
+		}
+		foreach ( WC()->mailer()->get_emails() as $key => $email ) {
+			if ( is_object( $email ) && isset( $email->id ) && $email->id === $statuses[ $slug ]['email'] ) {
+				return $email;
+			}
+		}
+		return null;
+	}
+
+	/**
+	 * Odkaz na nastavení e-mailu ve WooCommerce.
+	 */
+	public static function settings_url( $slug ) {
+		$email = self::email_for_status( $slug );
+		if ( ! $email ) {
+			return '';
+		}
+		foreach ( WC()->mailer()->get_emails() as $key => $obj ) {
+			if ( $obj === $email ) {
+				return admin_url( 'admin.php?page=wc-settings&tab=email&section=' . strtolower( $key ) );
+			}
+		}
+		return '';
 	}
 
 	public static function email_actions( $actions ) {

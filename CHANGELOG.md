@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.0] - 2026-12-17
+
+### Přidáno
+- Stránka **WooCommerce → Stavy objednávek**: přehled všech stavů na webu (WooCommerce, základní Bombora, vlastní, z jiných pluginů) s počtem objednávek, odkazem na filtrovaný seznam, příznakem „zaplacený“ a napojeným e-mailem (zapnuto/vypnuto, odkaz do nastavení).
+- Přidávání **vlastních stavů** z administrace: název, slug (automaticky z názvu, max. 17 znaků), pozice v seznamu, barvy štítku, „počítat jako zaplacený“, volitelně e-mail zákazníkovi.
+- E-mail pro vlastní stav: ID `bombora_<slug>`, obecná šablona „Stav Vaší objednávky č. X se změnil na: …“, ve výchozím stavu vypnutý, podpora Email Template Customizer.
+- Názvy vlastních stavů přeložitelné ve WPML → Překlad řetězců (doména `bombora-order-statuses`).
+
+### Pojistky
+- Slug se po vytvoření nemění; základní 4 stavy jsou zamčené (v kódu).
+- Stav s objednávkami nejde smazat; smazáním se odstraní i nastavení jeho e-mailu.
+- Kontrola kolizí slugu s WooCommerce, jinými pluginy a rezervovanými názvy.
+
 ## [1.0.0] - 2026-12-17
 
 ### Přidáno

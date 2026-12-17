@@ -19,6 +19,15 @@ Plugin dále zajišťuje:
 - barvy stavů v seznamu objednávek,
 - deklaraci kompatibility s HPOS.
 
+## Správa stavů (WooCommerce → Stavy objednávek)
+
+- **Přehled:** všechny stavy na webu v pořadí, počet objednávek (odkaz na filtrovaný seznam), zaplacený ano/ne, napojený e-mail a jeho stav, typ (WooCommerce / Základní Bombora / Vlastní / Jiný plugin).
+- **Přidat stav:** název, slug (nepovinný, jinak z názvu; a–z, 0–9, pomlčka, max. 17 znaků), pozice „za stavem…“, barvy, zaplacený, e-mail zákazníkovi.
+- Vlastní stavy jsou uložené v DB webu (option `bombora_so_custom_statuses`), každý e-shop má své. Základní 4 stavy jsou v kódu a nejdou upravit ani smazat.
+- Stav s objednávkami nejde smazat. Objednávky nejdřív přesuňte (pozor: hromadná změna stavu odešle zákazníkům e-maily cílového stavu, pokud jsou zapnuté).
+- E-mail vlastního stavu: ID `bombora_<slug>` (pomlčky → podtržítka), výchozí stav **vypnuto**. Vlastní text přes Email Template Customizer nebo soubor `{child-theme}/woocommerce/emails/bombora_<slug>.php`.
+- Konvence pro nové stavy: slug česky bez diakritiky s pomlčkami (`ceka-na-platbu`, `doruceno`).
+
 ## E-maily
 
 - Nastavují se ve **WooCommerce → Nastavení → E-maily** (předmět, nadpis, doplňující text, zapnutí/vypnutí).

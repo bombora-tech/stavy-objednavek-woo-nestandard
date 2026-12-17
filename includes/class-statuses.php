@@ -101,11 +101,19 @@ class Bombora_SO_Statuses {
 
 	public static function admin_css() {
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
-		if ( ! $screen || ! in_array( $screen->id, array( 'woocommerce_page_wc-orders', 'edit-shop_order', 'shop_order' ), true ) ) {
+		if ( ! $screen || ! in_array( $screen->id, array( 'woocommerce_page_wc-orders', 'edit-shop_order', 'shop_order', 'woocommerce_page_bombora-order-statuses' ), true ) ) {
 			return;
 		}
 
 		$css = '';
+		if ( 'woocommerce_page_bombora-order-statuses' === $screen->id ) {
+			// Na vlastní stránce nejsou načtené styly WooCommerce – základní vzhled štítku.
+			$css .= '.bombora-so mark.order-status{display:inline-flex;line-height:2.5em;color:#454545;background:#e5e5e5;border-radius:4px;border-bottom:1px solid rgba(0,0,0,.05);margin:-.25em 0;cursor:inherit!important;white-space:nowrap;max-width:100%;}'
+				. '.bombora-so mark.order-status>span{margin:0 1em;overflow:hidden;text-overflow:ellipsis;}'
+				. '.bombora-so .status-processing{background:#c6e1c6;color:#2c4700}.bombora-so .status-on-hold{background:#f8dda7;color:#94660c}'
+				. '.bombora-so .status-completed{background:#c8d7e1;color:#2e4453}.bombora-so .status-failed{background:#eba3a3;color:#761919}'
+				. '.bombora-so .status-trash{background:#eba3a3;color:#761919}.bombora-so td{vertical-align:middle}';
+		}
 		foreach ( bombora_so_get_statuses() as $slug => $s ) {
 			$class = sanitize_html_class( 'status-' . $slug );
 			$css  .= sprintf(
