@@ -1,0 +1,95 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Bombora Order Statuses\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "Order status"
+msgid "Zabaleno"
+msgstr "Упакован"
+
+msgid "Zabaleno"
+msgstr "Упакован"
+
+msgctxt "Order status"
+msgid "Na cestě"
+msgstr "В пути"
+
+msgid "Na cestě"
+msgstr "В пути"
+
+msgctxt "Order status"
+msgid "K vyzvednutí"
+msgstr "Готов к выдаче"
+
+msgctxt "Order status"
+msgid "Vráceno na sklad"
+msgstr "Возвращён на склад"
+
+msgid "Vráceno na sklad"
+msgstr "Возвращён на склад"
+
+msgid "Připraveno k vyzvednutí"
+msgstr "Готов к выдаче"
+
+msgid "Změnit stav na: %s"
+msgstr "Изменить статус на: %s"
+
+msgid "Stav: %s"
+msgstr "Статус: %s"
+
+msgid "Objednávka {order_number}: %s"
+msgstr "Заказ {order_number}: %s"
+
+msgid "Objednávka {order_number} je na cestě"
+msgstr "Заказ {order_number} в пути"
+
+msgid "Vaše objednávka je na cestě"
+msgstr "Ваш заказ в пути"
+
+msgid "Objednávka {order_number} je zabalená"
+msgstr "Заказ {order_number} упакован"
+
+msgid "Vaše objednávka je zabalená"
+msgstr "Ваш заказ упакован"
+
+msgid "Objednávka {order_number} je připravená k vyzvednutí"
+msgstr "Заказ {order_number} готов к выдаче"
+
+msgid "Objednávka je připravená k vyzvednutí"
+msgstr "Заказ готов к выдаче"
+
+msgid "Zásilka s objednávkou {order_number} se vrátila zpět"
+msgstr "Посылка с заказом {order_number} вернулась к нам"
+
+msgid "Zásilka se vrátila zpět k nám"
+msgstr "Посылка вернулась к нам"
+
+msgid "Dobrý den,"
+msgstr "Здравствуйте!"
+
+msgid "Stav Vaší objednávky č. %1$s se změnil na: %2$s."
+msgstr "Статус вашего заказа №%1$s изменился: %2$s."
+
+msgid ""
+"Vaše objednávka č. %s je na cestě. Dopravce Vás bude kontaktovat ohledně "
+"doručení."
+msgstr ""
+"Ваш заказ №%s в пути. Служба доставки свяжется с вами по поводу вручения."
+
+msgid "Vaše objednávka č. %s je zabalená a připravená k předání dopravci."
+msgstr "Ваш заказ №%s упакован и готов к передаче в службу доставки."
+
+msgid "Vaše objednávka č. %s je připravená k vyzvednutí na výdejním místě."
+msgstr "Ваш заказ №%s готов к выдаче в пункте выдачи."
+
+msgid ""
+"Zásilka s Vaší objednávkou č. %s se nám vrátila zpět na sklad. Pokud o ni "
+"máte stále zájem, odpovězte prosím na tento e-mail a domluvíme se na dalším "
+"postupu."
+msgstr ""
+"Посылка с вашим заказом №%s вернулась на наш склад. Если вы всё ещё хотите "
+"её получить, ответьте на это письмо, и мы договоримся, как поступить дальше."

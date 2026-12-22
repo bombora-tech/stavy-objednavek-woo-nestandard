@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.0] - 2026-12-22
+
+### Přidáno
+- Překlady názvů stavů (vidí je zákazník v „Můj účet“), výchozích předmětů, nadpisů a textů e-mailů: DE, NL, SK, FR, IT, PL, EN (US/GB), RU. Texty jen pro administraci zůstávají česky.
+
 ## [1.1.0] - 2026-12-17
 
 ### Přidáno

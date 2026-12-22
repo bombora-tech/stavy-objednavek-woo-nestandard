@@ -1,0 +1,98 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Bombora Order Statuses\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "Order status"
+msgid "Zabaleno"
+msgstr "Ingepakt"
+
+msgid "Zabaleno"
+msgstr "Ingepakt"
+
+msgctxt "Order status"
+msgid "Na cestě"
+msgstr "Onderweg"
+
+msgid "Na cestě"
+msgstr "Onderweg"
+
+msgctxt "Order status"
+msgid "K vyzvednutí"
+msgstr "Klaar om op te halen"
+
+msgctxt "Order status"
+msgid "Vráceno na sklad"
+msgstr "Teruggestuurd naar magazijn"
+
+msgid "Vráceno na sklad"
+msgstr "Teruggestuurd naar magazijn"
+
+msgid "Připraveno k vyzvednutí"
+msgstr "Klaar om op te halen"
+
+msgid "Změnit stav na: %s"
+msgstr "Status wijzigen in: %s"
+
+msgid "Stav: %s"
+msgstr "Status: %s"
+
+msgid "Objednávka {order_number}: %s"
+msgstr "Bestelling {order_number}: %s"
+
+msgid "Objednávka {order_number} je na cestě"
+msgstr "Bestelling {order_number} is onderweg"
+
+msgid "Vaše objednávka je na cestě"
+msgstr "Je bestelling is onderweg"
+
+msgid "Objednávka {order_number} je zabalená"
+msgstr "Bestelling {order_number} is ingepakt"
+
+msgid "Vaše objednávka je zabalená"
+msgstr "Je bestelling is ingepakt"
+
+msgid "Objednávka {order_number} je připravená k vyzvednutí"
+msgstr "Bestelling {order_number} ligt klaar om op te halen"
+
+msgid "Objednávka je připravená k vyzvednutí"
+msgstr "Je bestelling ligt klaar om op te halen"
+
+msgid "Zásilka s objednávkou {order_number} se vrátila zpět"
+msgstr "Het pakket met bestelling {order_number} is teruggestuurd"
+
+msgid "Zásilka se vrátila zpět k nám"
+msgstr "Je pakket is naar ons teruggestuurd"
+
+msgid "Dobrý den,"
+msgstr "Hallo,"
+
+msgid "Stav Vaší objednávky č. %1$s se změnil na: %2$s."
+msgstr "De status van je bestelling #%1$s is gewijzigd in: %2$s."
+
+msgid ""
+"Vaše objednávka č. %s je na cestě. Dopravce Vás bude kontaktovat ohledně "
+"doručení."
+msgstr ""
+"Je bestelling #%s is onderweg. De bezorgdienst neemt contact met je op over "
+"de bezorging."
+
+msgid "Vaše objednávka č. %s je zabalená a připravená k předání dopravci."
+msgstr ""
+"Je bestelling #%s is ingepakt en klaar voor overdracht aan de bezorgdienst."
+
+msgid "Vaše objednávka č. %s je připravená k vyzvednutí na výdejním místě."
+msgstr "Je bestelling #%s ligt klaar bij het afhaalpunt."
+
+msgid ""
+"Zásilka s Vaší objednávkou č. %s se nám vrátila zpět na sklad. Pokud o ni "
+"máte stále zájem, odpovězte prosím na tento e-mail a domluvíme se na dalším "
+"postupu."
+msgstr ""
+"Het pakket met je bestelling #%s is teruggestuurd naar ons magazijn. Wil je "
+"de bestelling nog steeds ontvangen? Beantwoord dan deze e-mail, dan spreken "
+"we samen de volgende stap af."

@@ -1,0 +1,98 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Bombora Order Statuses\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "Order status"
+msgid "Zabaleno"
+msgstr "Emballée"
+
+msgid "Zabaleno"
+msgstr "Emballée"
+
+msgctxt "Order status"
+msgid "Na cestě"
+msgstr "En route"
+
+msgid "Na cestě"
+msgstr "En route"
+
+msgctxt "Order status"
+msgid "K vyzvednutí"
+msgstr "Prête à être retirée"
+
+msgctxt "Order status"
+msgid "Vráceno na sklad"
+msgstr "Retournée à l’entrepôt"
+
+msgid "Vráceno na sklad"
+msgstr "Retournée à l’entrepôt"
+
+msgid "Připraveno k vyzvednutí"
+msgstr "Prête à être retirée"
+
+msgid "Změnit stav na: %s"
+msgstr "Changer l’état en : %s"
+
+msgid "Stav: %s"
+msgstr "État : %s"
+
+msgid "Objednávka {order_number}: %s"
+msgstr "Commande {order_number} : %s"
+
+msgid "Objednávka {order_number} je na cestě"
+msgstr "La commande {order_number} est en route"
+
+msgid "Vaše objednávka je na cestě"
+msgstr "Votre commande est en route"
+
+msgid "Objednávka {order_number} je zabalená"
+msgstr "La commande {order_number} est emballée"
+
+msgid "Vaše objednávka je zabalená"
+msgstr "Votre commande est emballée"
+
+msgid "Objednávka {order_number} je připravená k vyzvednutí"
+msgstr "La commande {order_number} est prête à être retirée"
+
+msgid "Objednávka je připravená k vyzvednutí"
+msgstr "Votre commande est prête à être retirée"
+
+msgid "Zásilka s objednávkou {order_number} se vrátila zpět"
+msgstr "Le colis de la commande {order_number} nous a été retourné"
+
+msgid "Zásilka se vrátila zpět k nám"
+msgstr "Votre colis nous a été retourné"
+
+msgid "Dobrý den,"
+msgstr "Bonjour,"
+
+msgid "Stav Vaší objednávky č. %1$s se změnil na: %2$s."
+msgstr "L’état de votre commande n° %1$s est maintenant : %2$s."
+
+msgid ""
+"Vaše objednávka č. %s je na cestě. Dopravce Vás bude kontaktovat ohledně "
+"doručení."
+msgstr ""
+"Votre commande n° %s est en route. Le transporteur vous contactera au sujet "
+"de la livraison."
+
+msgid "Vaše objednávka č. %s je zabalená a připravená k předání dopravci."
+msgstr ""
+"Votre commande n° %s est emballée et prête à être remise au transporteur."
+
+msgid "Vaše objednávka č. %s je připravená k vyzvednutí na výdejním místě."
+msgstr "Votre commande n° %s est prête à être retirée au point de retrait."
+
+msgid ""
+"Zásilka s Vaší objednávkou č. %s se nám vrátila zpět na sklad. Pokud o ni "
+"máte stále zájem, odpovězte prosím na tento e-mail a domluvíme se na dalším "
+"postupu."
+msgstr ""
+"Le colis de votre commande n° %s est revenu à notre entrepôt. Si vous "
+"souhaitez toujours le recevoir, répondez à cet e-mail et nous conviendrons "
+"ensemble de la suite."
