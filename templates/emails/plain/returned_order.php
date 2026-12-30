@@ -14,7 +14,7 @@ echo "=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 esc_html_e( 'Dobrý den,', 'stavy-objednavek' );
 echo "\n\n";
-printf( esc_html__( 'Zásilka s Vaší objednávkou č. %s se nám vrátila zpět na sklad. Pokud o ni máte stále zájem, odpovězte prosím na tento e-mail a domluvíme se na dalším postupu.', 'stavy-objednavek' ), esc_html( $order->get_order_number() ) );
+printf( esc_html__( 'Zásilka s Vaší objednávkou č. %s nebyla doručena ani vyzvednuta a dopravce ji vrací zpět na náš sklad. Pokud o ni máte stále zájem, odpovězte prosím na tento e-mail a domluvíme se na dalším postupu.', 'stavy-objednavek' ), esc_html( $order->get_order_number() ) );
 echo "\n\n----------------------------------------\n\n";
 
 do_action( 'woocommerce_email_order_details', $order, $sent_to_admin, $plain_text, $email );

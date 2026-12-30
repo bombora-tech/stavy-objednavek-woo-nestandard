@@ -13,7 +13,7 @@ defined( 'ABSPATH' ) || exit;
 do_action( 'woocommerce_email_header', $email_heading, $email ); ?>
 
 <p><?php esc_html_e( 'Dobrý den,', 'stavy-objednavek' ); ?></p>
-<p><?php printf( esc_html__( 'Zásilka s Vaší objednávkou č. %s se nám vrátila zpět na sklad. Pokud o ni máte stále zájem, odpovězte prosím na tento e-mail a domluvíme se na dalším postupu.', 'stavy-objednavek' ), esc_html( $order->get_order_number() ) ); ?></p>
+<p><?php printf( esc_html__( 'Zásilka s Vaší objednávkou č. %s nebyla doručena ani vyzvednuta a dopravce ji vrací zpět na náš sklad. Pokud o ni máte stále zájem, odpovězte prosím na tento e-mail a domluvíme se na dalším postupu.', 'stavy-objednavek' ), esc_html( $order->get_order_number() ) ); ?></p>
 
 <?php
 do_action( 'woocommerce_email_order_details', $order, $sent_to_admin, $plain_text, $email );

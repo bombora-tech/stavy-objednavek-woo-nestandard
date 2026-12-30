@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.1] - 2026-12-30
+
+### Změněno
+- E-mail „Vráceno na sklad“: text, nadpis a předmět říkají, že se zásilka vrací (dřív, že už se vrátila). Stav se nastavuje, jakmile dopravce zahájí vracení. Upraveno ve všech jazycích.
+
 ## [1.2.0] - 2026-12-22
 
 ### Přidáno
